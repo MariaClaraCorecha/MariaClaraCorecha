@@ -10,7 +10,7 @@
   <img src="https://img.shields.io/badge/Aberta%20a%20oportunidades-2ea44f?style=for-the-badge" />
 </p>
 
-Sou desenvolvedora Full Stack no **Grupo Mônaco**, onde construo sistemas corporativos de ponta a ponta — da modelagem de domínio com **DDD** às APIs em **Laravel**, integrações com **Oracle** e interfaces em **Angular**. Gosto de resolver problemas de arquitetura e performance, sempre buscando código limpo e escalável. Hoje também estudo **Java/Spring Boot** e curso **Ciência da Computação**.
+
 
 <p align="center">
   <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
